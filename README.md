@@ -53,9 +53,11 @@ The core produces the Tier 1 record only. These are optional proposals for later
 
 Whatever is added, the core record must stay checkable from the primary sources it cites.
 
-## Contributing
+## Join in
 
-Feedback, corrections, and suggestions are welcome as issues. To correct a claim, name the claim, give the primary document address, the exact text, and its date.
+Pick a seed cluster you know, run the starter, and tell us where it works or where it falls short. You can help by re-checking a source, flagging an ambiguous instruction, or proposing a clearer way to record an unknown. You don't need to build a whole ledger to contribute.
+
+[Open a GitHub issue](https://github.com/k9000doge/commercial-ledger-core/issues/new) with one concrete example. For a correction, include the claim, the primary-source URL, a short exact quote, and the document date. If a source is missing or unreachable, say what you checked and when. Please leave out private material and personal contact details.
 
 ## License
 
